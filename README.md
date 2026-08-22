@@ -1,3 +1,3 @@
-# Turso CLI
+# Turso Container
 
-This repository contains the Dockerfile for `tarunsrisai/turso-cli`.
+This repository contains the Dockerfile for `tarunsrisai/turso-container`.
