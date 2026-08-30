@@ -1,0 +1,6 @@
+services:
+  turso-container:
+    command: turso
+    build:
+      context: .
+      dockerfile: Dockerfile
