@@ -1,6 +1,4 @@
 services:
   turso-container:
     command: turso
-    build:
-      context: .
-      dockerfile: Dockerfile
+    image: ghcr.io/tarun-sri-sai/turso-container:latest
